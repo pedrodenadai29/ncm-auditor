@@ -1,6 +1,6 @@
 # Auditoria Assistida de NCM/TIPI
 
-**Classificação:** ferramenta interna de apoio fiscal · **Visibilidade recomendada:** privada · **Branch principal:** `main`
+**Classificação:** ferramenta interna de apoio fiscal · **Visibilidade:** pública · **Branch principal:** `main`
 
 ## Visão geral
 
