@@ -2,7 +2,7 @@
 
 **Demonstração:** Ferramenta Python de linha de comando; planilha de entrada não incluída.
 
-**Validações:** [GitHub Actions](https://github.com/pedrodenadai29/ncm-auditor/actions)
+**Validações:** [GitHub Actions](https://github.com/pedrodenadai29/ncm-classification-auditor/actions)
 
 ## Visão geral
 
