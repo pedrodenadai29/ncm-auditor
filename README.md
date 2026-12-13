@@ -1,63 +1,42 @@
-# Auditoria Assistida de NCM/TIPI
+# NCM/TIPI Classification Auditor
 
-**Demonstração:** Ferramenta Python de linha de comando; planilha de entrada não incluída.
+[Português (Brasil)](README.pt-BR.md) · [Automated checks](https://github.com/pedrodenadai29/ncm-auditor/actions) · [Visual portfolio](https://github.com/pedrodenadai29/pedrodenadai29/blob/main/docs/portfolio-previews.md)
 
-**Validações:** [GitHub Actions](https://github.com/pedrodenadai29/ncm-auditor/actions)
+## Overview
 
-## Visão geral
+Python command-line tool for assisting Brazilian NCM/TIPI classification review in Excel. It compares item descriptions with a reference catalog, ranks candidates and exports recommendations with explanations.
 
-Ferramenta de linha de comando em Python para apoiar a revisão de classificações NCM em planilhas Excel. Compara descrições de itens com o catálogo NCM/TIPI, ranqueia candidatos e gera uma planilha de resultado com recomendações e justificativas.
+## Features
 
-## Funcionalidades
+- Flexible header detection, description normalization and preservation of NCM codes as text.
+- Character TF-IDF, token similarity and fuzzy matching with technical and fiscal signals.
+- Up to three ranked candidates per item, supporting explanations, batch processing and formatted Excel export.
 
-- Leitura do catálogo na aba `Tabela Completa` e dos itens na aba `Tabela a Tratar`.
-- Identificação flexível de cabeçalhos e normalização de descrições.
-- Preservação de códigos NCM como texto.
-- Busca lexical por TF-IDF de caracteres, similaridade por tokens e fuzzy matching.
-- Sinais técnicos, âncoras fiscais e termos automotivos na classificação de candidatos.
-- Ranking de até três NCMs por item e geração de justificativas.
-- Processamento em lotes e exportação Excel formatada.
+## Visual demonstration
 
-## Tecnologias e arquitetura
+Command-line processing and an Excel result are the primary demonstration outputs. No verified synthetic workbook screenshot is included.
 
-Python 3.10+, Pandas, NumPy, openpyxl, SciPy, scikit-learn/TF-IDF e RapidFuzz. A ferramenta processa planilhas localmente; não foi identificado serviço web ou banco centralizado.
+## Technology stack
 
-## Requisitos e execução
+Python 3.10+, Pandas, NumPy, OpenPyXL, SciPy, scikit-learn and RapidFuzz.
 
-Crie e ative um ambiente virtual Python:
+## Installation and usage
 
-```bash
-python -m venv .venv
-# Windows
-.venv\Scripts\activate
-# Linux/macOS
-source .venv/bin/activate
-```
-
-Instale as dependências e execute a ferramenta:
+Create and activate a Python virtual environment, then run:
 
 ```bash
 python -m pip install -r requirements.txt
-python script.py
-```
-
-
-Parâmetros disponíveis:
-
-```bash
 python script.py --input NCM.xlsx --output NCM_Auditado_Resultado.xlsx --batch-size 100
 ```
 
-## Dados de entrada e resultado
+The input workbook requires sheets `Tabela Completa` and `Tabela a Tratar`; the output includes `Auditoria NCM`. The input workbook is not supplied.
 
-A entrada padrão é `NCM.xlsx`, com as abas `Tabela Completa` e `Tabela a Tratar`. A saída padrão é `NCM_Auditado_Resultado.xlsx`, com a aba `Auditoria NCM`, dados originais, opções ranqueadas e justificativas.
+## Data, security and limitations
 
-A escala de confiança é heurística; não representa probabilidade estatística de acerto nem decisão fiscal automática. A classificação definitiva exige análise técnica das regras e notas legais aplicáveis por profissional habilitado.
+Scores are heuristic, not calibrated probabilities or automatic fiscal decisions. A qualified professional must confirm the applicable legal notes and classification rules. Keep authorized, current catalogs and operational item data outside Git. The application processes files locally.
 
-## Dados, segurança e privacidade
+## Project documentation
 
-Os arquivos operacionais de entrada e saída não são distribuídos. Utilize localmente uma cópia autorizada e atualizada do catálogo e da base a tratar. Não versione planilhas com códigos, descrições ou informações comerciais de clientes e produtos.
+[Project context](PROJECT_CONTEXT.md) · [Input data](docs/INPUT_DATA.md) · [Changelog](CHANGELOG.md) · [Security](SECURITY.md)
 
-## Testes e documentação
-
-Consulte `PROJECT_CONTEXT.md`, `CHANGELOG.md` e `docs/INPUT_DATA.md`.
+The original Portuguese documentation is preserved in [README.pt-BR.md](README.pt-BR.md), including additional configuration details and limitations.
