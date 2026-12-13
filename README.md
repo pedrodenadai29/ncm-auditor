@@ -18,11 +18,11 @@ Ferramenta de linha de comando em Python para apoiar a revisão de classificaç�
 
 ## Tecnologias e arquitetura
 
-Python 3.10+, openpyxl, scikit-learn/TF-IDF e RapidFuzz. A ferramenta processa planilhas localmente; não foi identificado serviço web ou banco centralizado.
+Python 3.10+, Pandas, NumPy, openpyxl, SciPy, scikit-learn/TF-IDF e RapidFuzz. A ferramenta processa planilhas localmente; não foi identificado serviço web ou banco centralizado.
 
 ## Requisitos e execução
 
-Crie ambiente virtual e instale `requirements.txt`:
+Crie e ative um ambiente virtual Python:
 
 ```bash
 python -m venv .venv
@@ -30,9 +30,16 @@ python -m venv .venv
 .venv\Scripts\activate
 # Linux/macOS
 source .venv/bin/activate
-pip install -r requirements.txt
+```
+
+Instale as dependências e execute a ferramenta:
+
+```bash
+python -m pip install pandas openpyxl scikit-learn rapidfuzz numpy scipy
 python script.py
 ```
+
+**Nota de instalação:** na versão atual, `requirements.txt` contém o comando de instalação completo, não uma lista de dependências no formato esperado por `pip install -r requirements.txt`. Utilize o comando acima até que o manifesto seja corrigido.
 
 Parâmetros disponíveis:
 
