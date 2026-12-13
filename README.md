@@ -1,6 +1,8 @@
 # Auditoria Assistida de NCM/TIPI
 
-**Classificação:** ferramenta interna de apoio fiscal · **Visibilidade:** pública · **Branch principal:** `main`
+**Demonstração:** Ferramenta Python de linha de comando; planilha de entrada não incluída.
+
+**Validações:** [GitHub Actions](https://github.com/pedrodenadai29/ncm-auditor/actions)
 
 ## Visão geral
 
