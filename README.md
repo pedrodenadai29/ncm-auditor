@@ -35,11 +35,10 @@ source .venv/bin/activate
 Instale as dependências e execute a ferramenta:
 
 ```bash
-python -m pip install pandas openpyxl scikit-learn rapidfuzz numpy scipy
+python -m pip install -r requirements.txt
 python script.py
 ```
 
-**Nota de instalação:** na versão atual, `requirements.txt` contém o comando de instalação completo, não uma lista de dependências no formato esperado por `pip install -r requirements.txt`. Utilize o comando acima até que o manifesto seja corrigido.
 
 Parâmetros disponíveis:
 
